@@ -1,0 +1,25 @@
+{
+  "name": "Mini CRM Cleaner",
+  "short_name": "Cleaner",
+  "description": "App dọn phòng cho cleaner homestay",
+  "start_url": "/cleaner/tasks",
+  "scope": "/cleaner",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf2f8",
+  "theme_color": "#db2777",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
